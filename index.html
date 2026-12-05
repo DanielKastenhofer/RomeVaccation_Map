@@ -230,13 +230,14 @@ var DAYS = [
  {id:'so', wd:'So', date:'6.12.', title:'Sonntag, 6. Dezember', sub:'Altstadt, Jüdisches Viertel, Trastevere und Gianicolo',
   note:'Heute ist Gratis-Sonntag in den staatlichen Stätten, Kolosseum und Pantheon sind daher überlaufen und bleiben außen vor.',
   stops:[
-   home('09:30','Frühstück in einer Bar, dann los.',['walk',10]),
-   {t:'10:00',n:'Piazza Navona',d:'Bei Tageslicht: Weihnachtsmarkt, Vierströmebrunnen, Sant’Agnese in Agone.',ll:[41.8990,12.4731],q:'Piazza Navona, Roma',go:['walk',4]},
-   {t:'10:30',n:'Via dei Coronari',d:'Ruhige Gasse mit Antiquitätenläden.',ll:[41.9008,12.4700],q:'Via dei Coronari, Roma',go:['walk',5]},
-   {t:'11:00',n:'Engelsbrücke',d:'Berninis Engel, dahinter die Engelsburg und der Blick zum Petersdom.',ll:[41.9018,12.4664],q:'Ponte Sant Angelo, Roma',go:['walk',15]},
+   home('09:30','Frühstück in einer Bar, dann los.',['walk',15]),
+   {t:'09:45',n:'Trevi-Brunnen',d:'Bei Tageslicht und noch wenig los. Münze werfen: mit dem Rücken zum Brunnen, rechte Hand, über die linke Schulter. Der Bereich am Becken kostet 2 € pro Person, am Eingang nur Karte.',ll:[41.9009,12.4833],q:'Fontana di Trevi, Roma',go:['walk',15]},
+   {t:'10:20',n:'Piazza Navona',d:'Bei Tageslicht: Weihnachtsmarkt, Vierströmebrunnen, Sant’Agnese in Agone.',ll:[41.8990,12.4731],q:'Piazza Navona, Roma',go:['walk',4]},
+   {t:'10:45',n:'Via dei Coronari',d:'Ruhige Gasse mit Antiquitätenläden.',ll:[41.9008,12.4700],q:'Via dei Coronari, Roma',go:['walk',5]},
+   {t:'11:10',n:'Engelsbrücke',d:'Berninis Engel, dahinter die Engelsburg und der Blick zum Petersdom.',ll:[41.9018,12.4664],q:'Ponte Sant Angelo, Roma',go:['walk',15]},
    via(41.8992,12.4650),
-   {t:'11:30',n:'Via Giulia',d:'Renaissancestraße fast ohne Verkehr, am Ende der efeubewachsene Arco Farnese.',ll:[41.8943,12.4695],q:'Arco Farnese, Via Giulia, Roma',go:['walk',11]},
-   {t:'12:15',n:'Fontana delle Tartarughe',d:'Schildkrötenbrunnen auf der Piazza Mattei.',ll:[41.8938,12.4776],q:'Fontana delle Tartarughe, Roma',go:['walk',3]},
+   {t:'11:40',n:'Via Giulia',d:'Renaissancestraße fast ohne Verkehr, am Ende der efeubewachsene Arco Farnese.',ll:[41.8943,12.4695],q:'Arco Farnese, Via Giulia, Roma',go:['walk',11]},
+   {t:'12:20',n:'Fontana delle Tartarughe',d:'Schildkrötenbrunnen auf der Piazza Mattei.',ll:[41.8938,12.4776],q:'Fontana delle Tartarughe, Roma',go:['walk',3]},
    {n:'Portico d’Ottavia',d:'Antike Säulenhalle mitten im Viertel.',ll:[41.8924,12.4786],q:'Portico d Ottavia, Roma',go:['walk',2]},
    {n:'Teatro di Marcello',d:'Sieht aus wie ein kleines Kolosseum.',ll:[41.8919,12.4797],q:'Teatro di Marcello, Roma',go:['walk',3]},
    {t:'13:00',n:'Snack im Jüdischen Viertel',d:'Ohne Reservierung, nur eine Kleinigkeit. Zum Beispiel Carciofi alla giudia (frittierte Artischocken) entlang der Via del Portico d’Ottavia.',ll:[41.8927,12.4779],q:'Via del Portico d Ottavia, Roma',go:['walk',4]},
@@ -248,7 +249,7 @@ var DAYS = [
    home('Abend','Zu Fuß über den Ponte Garibaldi oder mit der Tram 8 (Belli bis Arenula).')
   ]},
  {id:'mo', wd:'Mo', date:'7.12.', title:'Montag, 7. Dezember', sub:'Petersdom, Deutscher Friedhof, Pantheon und Weihnachtsbeleuchtung',
-  note:'Vormittags Vatikan mit dem Campo Santo Teutonico, mittags Zeit für das am Freitag Verpasste, abends Münze in den Trevi-Brunnen. Restaurant frei wählen und Uber für Dienstag vorbuchen.',
+  note:'Vormittags Vatikan mit dem Campo Santo Teutonico, mittags Zeit für das am Freitag Verpasste. Abends Restaurant frei wählen und Uber für Dienstag vorbuchen.',
   stops:[
    home('07:30','Taxi vom Largo Argentina. Alternativ Bus 40 oder 64.',['taxi',10]),
    {t:'08:30',n:'Kuppel & Petersdom',d:'Kuppel reserviert. Vorher Sicherheitskontrolle, die ist vor 8 Uhr kurz. Die Kuppel dauert ca. 1 Stunde, der Abstieg endet in der Basilika. Eintritt in die Basilika frei, Schultern und Knie bedeckt.',ll:[41.9022,12.4545],k:'fix',q:'Basilica di San Pietro, Città del Vaticano',go:['direct',0,'Links vom Petersdom bei der Schweizergarde (Largo Paolo VI) auf Deutsch sagen, dass ihr zum Campo Santo Teutonico wollt · ca. 5 Min.']},
@@ -265,9 +266,8 @@ var DAYS = [
    via(41.9062,12.4836),
    {t:'16:20',n:'Pincio-Terrasse',d:'Sonnenuntergang (ca. 16:40) über der Piazza del Popolo.',ll:[41.9111,12.4776],q:'Terrazza del Pincio, Roma',go:['walk',3]},
    {t:'17:00',n:'Piazza del Popolo',d:'Von hier die Via del Corso entlang.',ll:[41.9107,12.4764],q:'Piazza del Popolo, Roma',go:['walk',12]},
-   {n:'Via Condotti',d:'Weihnachtsbeleuchtung und Schaufenster.',ll:[41.9048,12.4796],q:'Via dei Condotti, Roma',go:['walk',10]},
-   {t:'ca. 17:45',n:'Trevi-Brunnen',d:'Münze werfen: mit dem Rücken zum Brunnen, rechte Hand, über die linke Schulter. Der Bereich am Becken kostet 2 € pro Person (bis 22 Uhr, am Eingang nur Karte).',ll:[41.9009,12.4833],q:'Fontana di Trevi, Roma',go:['walk',15]},
-   home('18:30','Pause. 19:30 Abendessen, Restaurant frei wählen (ohne Reservierung lieber früh hingehen). Danach packen und Uber für Dienstag vorbuchen.')
+   {n:'Via Condotti',d:'Weihnachtsbeleuchtung und Schaufenster.',ll:[41.9048,12.4796],q:'Via dei Condotti, Roma',go:['walk',20]},
+   home('18:15','Pause. 19:30 Abendessen, Restaurant frei wählen (ohne Reservierung lieber früh hingehen). Danach packen und Uber für Dienstag vorbuchen.')
   ]},
  {id:'di', wd:'Di', date:'8.12.', title:'Dienstag, 8. Dezember', sub:'Abreise am Vormittag',
   note:'Kein Programm mehr: Frühstück, Check-out und mit dem vorgebuchten Uber zum Flughafen.',
