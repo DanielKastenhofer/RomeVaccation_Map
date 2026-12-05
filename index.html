@@ -198,19 +198,13 @@ function home(t,d,go){ return {t:t,n:HOME.n,d:d,ll:HOME.ll,k:'home',q:HOME.q,go:
 function via(lat,lng){ return {via:true,ll:[lat,lng]}; }
 
 var DAYS = [
- {id:'fr', wd:'Fr', date:'4.12.', title:'Freitag, 4. Dezember', sub:'Anreise und erste Runde durch die Altstadt',
-  note:'Die Runde am Nachmittag ist ca. 2 km lang und endet bei der Unterkunft. Je nach Ankunftszeit lässt sie sich kürzen.',
+ {id:'fr', wd:'Fr', date:'4.12.', title:'Freitag, 4. Dezember', sub:'Anreise und erster Abend',
+  note:'So ist der Abend gelaufen. Piazza Navona, Campo de’ Fiori, San Luigi dei Francesi und Piazza della Minerva sind jetzt auf Samstag bis Montag verteilt.',
   stops:[
-   home('Ankunft','Check-in. Taxi vom Flughafen zum Fixpreis: 55 € ab Fiumicino, 40 € ab Ciampino.',['walk',7]),
-   {t:'Nachmittag',n:'Piazza della Minerva',d:'Berninis Elefant mit Obelisk. Die Kirche Santa Maria sopra Minerva ist nachmittags meist ab 15 Uhr offen.',ll:[41.8980,12.4777],q:'Piazza della Minerva, Roma',go:['walk',1]},
-   {n:'Pantheon (außen)',d:'Innen am Montag um 15:00.',ll:[41.8986,12.4768],q:'Pantheon, Roma',go:['walk',4]},
-   {n:'San Luigi dei Francesi',d:'Optional: drei Caravaggios, Eintritt frei.',ll:[41.8996,12.4747],k:'opt',q:'San Luigi dei Francesi, Roma',go:['walk',3]},
-   {n:'Piazza Navona',d:'Vierströmebrunnen und Weihnachtsmarkt.',ll:[41.8990,12.4731],q:'Piazza Navona, Roma',go:['walk',7]},
-   {n:'Campo de’ Fiori',d:'Vormittags Markt, abends Bars.',ll:[41.8956,12.4722],q:'Campo de Fiori, Roma',go:['walk',5]},
-   home('Pause','Kurz frisch machen. Emma ist im Nachbarhaus.',['walk',1]),
-   {t:'18:30',n:'Emma Pizzeria',d:'Via del Monte della Farina 28',ll:[41.89480,12.47524],k:'fix',q:'Emma Pizzeria, Via del Monte della Farina 28, Roma',go:['walk',15]},
-   {t:'ca. 20:15',n:'Trevi-Brunnen',d:'Abends beleuchtet und weniger voll. Bis 22 Uhr kostet der Bereich am Becken 2 €, am Eingang nur Kartenzahlung.',ll:[41.9009,12.4833],q:'Fontana di Trevi, Roma',go:['walk',8]},
-   {n:'Pantheon bei Nacht',d:'Rückweg über die beleuchtete Piazza della Rotonda.',ll:[41.8986,12.4768],q:'Pantheon, Roma',go:['walk',8]},
+   home('Ankunft','Check-in.',['walk',2]),
+   {t:'18:30',n:'Come ’na Vorta Pasta e Vino',d:'Via Florida 23. Erledigt ✓',ll:[41.89478,12.47686],k:'fix',q:'Come na Vorta Pasta e Vino, Via Florida 23, Roma',go:['walk',14]},
+   {n:'Trevi-Brunnen',d:'Erledigt ✓',ll:[41.9009,12.4833],q:'Fontana di Trevi, Roma',go:['walk',8]},
+   {n:'Pantheon (außen)',d:'Erledigt ✓ Innen am Montag um 15:00.',ll:[41.8986,12.4768],q:'Pantheon, Roma',go:['walk',8]},
    home('Abend','')
   ]},
  {id:'sa', wd:'Sa', date:'5.12.', title:'Samstag, 5. Dezember', sub:'Antikes Rom',
@@ -225,8 +219,9 @@ var DAYS = [
    {t:'14:15',n:'Forum Romanum',d:'Bergab durch das Forum bis zum Ausgang Richtung Kapitol. Bis ca. 15:45 hinausgehen.',ll:[41.8925,12.4853],k:'fix',q:'Foro Romano, Roma',go:['direct',0]},
    {t:'16:00',n:'Kapitol (Campidoglio)',d:'Von der Terrasse rechts hinter dem Senatorenpalast: Blick über das Forum zum Sonnenuntergang (ca. 16:40).',ll:[41.8934,12.4828],q:'Piazza del Campidoglio, Roma',go:['walk',5]},
    {t:'16:45',n:'Piazza Venezia & Vittoriano',d:'Optional mit dem Panoramaaufzug auf die Dachterrasse (letzter Einlass 18:45).',ll:[41.8950,12.4829],q:'Altare della Patria, Roma',go:['walk',10]},
-   home('17:30','Pause vor dem Abendessen.',['walk',7]),
-   {t:'20:00',n:'Da Fortunata Pellegrino',d:'Via del Pellegrino 11. Anfrage läuft, Backup: Roscioli.',ll:[41.89612,12.47167],k:'open',q:'Osteria da Fortunata, Via del Pellegrino 11, Roma',go:['walk',7]},
+   home('17:30','Pause vor dem Abendessen. Um ca. 19:40 losgehen.',['walk',5]),
+   {t:'19:45',n:'Campo de’ Fiori',d:'Am Freitag verpasst und genau am Weg: abends belebter Platz mit dem Giordano-Bruno-Denkmal.',ll:[41.8956,12.4722],q:'Campo de Fiori, Roma',go:['walk',3]},
+   {t:'20:00',n:'Da Fortunata Pellegrino',d:'Via del Pellegrino 11. Reserviert.',ll:[41.89612,12.47167],k:'fix',q:'Osteria da Fortunata, Via del Pellegrino 11, Roma',go:['walk',7]},
    home('Abend','')
   ]},
  {id:'so', wd:'So', date:'6.12.', title:'Sonntag, 6. Dezember', sub:'Altstadt, Jüdisches Viertel, Trastevere und Gianicolo',
@@ -240,8 +235,7 @@ var DAYS = [
    {t:'11:30',n:'Via Giulia',d:'Renaissancestraße fast ohne Verkehr, am Ende der efeubewachsene Arco Farnese.',ll:[41.8943,12.4695],q:'Arco Farnese, Via Giulia, Roma',go:['walk',11]},
    {t:'12:15',n:'Fontana delle Tartarughe',d:'Schildkrötenbrunnen auf der Piazza Mattei.',ll:[41.8938,12.4776],q:'Fontana delle Tartarughe, Roma',go:['walk',3]},
    {n:'Portico d’Ottavia',d:'Antike Säulenhalle mitten im Viertel.',ll:[41.8924,12.4786],q:'Portico d Ottavia, Roma',go:['walk',2]},
-   {n:'Teatro di Marcello',d:'Sieht aus wie ein kleines Kolosseum.',ll:[41.8919,12.4797],q:'Teatro di Marcello, Roma',go:['walk',3]},
-   {t:'13:00',n:'Mittagessen im Jüdischen Viertel',d:'Via del Portico d’Ottavia. Carciofi alla giudia probieren. Noch reservieren.',ll:[41.8927,12.4779],k:'open',q:'Via del Portico d Ottavia, Roma',go:['walk',4]},
+   {n:'Teatro di Marcello',d:'Sieht aus wie ein kleines Kolosseum. Danach um 13:00 Mittagessen (reserviert).',ll:[41.8919,12.4797],q:'Teatro di Marcello, Roma',go:['walk',3]},
    {t:'14:30',n:'Tiberinsel',d:'Über den Ponte Fabricio, die älteste Brücke Roms.',ll:[41.8907,12.4777],q:'Isola Tiberina, Roma',go:['walk',11]},
    {t:'14:45',n:'Santa Maria in Trastevere',d:'Basilika mit goldenen Mosaiken.',ll:[41.8895,12.4697],q:'Basilica di Santa Maria in Trastevere, Roma',go:['walk',13]},
    {t:'15:30',n:'Fontana dell’Acqua Paola',d:'Auf halbem Weg bergauf. Alternative: Taxi hinauf.',ll:[41.8888,12.4641],q:'Fontana dell Acqua Paola, Roma',go:['walk',6]},
@@ -249,31 +243,31 @@ var DAYS = [
    {t:'18:15',n:'Tonnarello',d:'Via della Paglia. Keine Reservierung, vor 19:00 dort sein. Davor Aperitivo in Trastevere.',ll:[41.88980,12.46930],q:'Tonnarello, Via della Paglia, Roma',go:['walk',15]},
    home('Abend','Zu Fuß über den Ponte Garibaldi oder mit der Tram 8 (Belli bis Arenula).')
   ]},
- {id:'mo', wd:'Mo', date:'7.12.', title:'Montag, 7. Dezember', sub:'Petersdom, Pantheon und Weihnachtsbeleuchtung',
-  note:'Früh am Petersdom, dann lange Mittagspause: Zwischen Vormittag und Pantheon bleiben gut vier Stunden Luft.',
+ {id:'mo', wd:'Mo', date:'7.12.', title:'Montag, 7. Dezember', sub:'Petersdom, Deutscher Friedhof, Pantheon und Weihnachtsbeleuchtung',
+  note:'Vormittags Vatikan mit dem Campo Santo Teutonico, mittags Zeit für das am Freitag Verpasste. Abends Restaurant frei wählen und Uber für Dienstag vorbuchen.',
   stops:[
-   home('07:30','Taxi vom Largo Argentina. Alternativ Bus 40 oder 64.',['taxi',10]),
-   {t:'07:45',n:'Petersdom',d:'Optional zuerst die Kuppel (ca. 1 Stunde), danach die Basilika. Eintritt frei, Schultern und Knie bedeckt.',ll:[41.9022,12.4545],q:'Basilica di San Pietro, Città del Vaticano',go:['walk',3]},
-   {t:'09:30',n:'Petersplatz',d:'Danach Kaffee im Borgo. Zurück mit Taxi oder Bus 40 bzw. 64.',ll:[41.9022,12.4573],q:'Piazza San Pietro, Città del Vaticano',go:['taxi',12]},
-   home('10:45','Freie Zeit und Mittagessen in der Nähe.',['walk',2]),
-   {n:'Largo di Torre Argentina',d:'Wer mag: Tempelruinen, der Ort von Caesars Ermordung und eine Katzenkolonie.',ll:[41.8953,12.4768],k:'opt',q:'Largo di Torre Argentina, Roma',go:['walk',6]},
-   {n:'Campo de’ Fiori',d:'Wer mag: Markt bis zum frühen Nachmittag.',ll:[41.8956,12.4722],k:'opt',q:'Campo de Fiori, Roma',go:['walk',5]},
-   home('Mittag','Pause vor dem Pantheon.',['walk',8]),
+   home('08:00','Taxi vom Largo Argentina. Alternativ Bus 40 oder 64.',['taxi',10]),
+   {t:'08:30',n:'Kuppel & Petersdom',d:'Zuerst die Kuppel (ca. 1 Stunde), der Abstieg endet in der Basilika. Eintritt in die Basilika frei, Schultern und Knie bedeckt.',ll:[41.9022,12.4545],k:'fix',q:'Basilica di San Pietro, Città del Vaticano',go:['direct',0,'Links vom Petersdom bei der Schweizergarde (Largo Paolo VI) auf Deutsch sagen, dass ihr zum Campo Santo Teutonico wollt · ca. 5 Min.']},
+   {t:'10:15',n:'Campo Santo Teutonico',d:'Der Deutsche Friedhof im Vatikan. Nur vormittags offen (9–12 Uhr), Eintritt frei. Dauer ca. 30 Minuten.',ll:[41.90656,12.45442],q:'Campo Santo Teutonico, Via della Sagrestia 17, Città del Vaticano',go:['direct',0,'Zurück durch die Wache auf den Petersplatz · ca. 5 Min.']},
+   {t:'10:45',n:'Petersplatz',d:'Danach Kaffee im Borgo. Zurück mit Taxi oder Bus 40 bzw. 64.',ll:[41.9022,12.4573],q:'Piazza San Pietro, Città del Vaticano',go:['taxi',12]},
+   home('11:30','Kurz ankommen.',['walk',5]),
+   {t:'11:45',n:'Campo de’ Fiori',d:'Am Freitag verpasst: Markt bis zum frühen Nachmittag.',ll:[41.8956,12.4722],k:'opt',q:'Campo de Fiori, Roma',go:['walk',8]},
+   {t:'12:15',n:'San Luigi dei Francesi',d:'Am Freitag verpasst: drei Caravaggios, Eintritt frei. Mittags bis 12:45 offen, danach wieder ab 14:30.',ll:[41.8995,12.4750],k:'opt',q:'San Luigi dei Francesi, Roma',go:['walk',4]},
+   {t:'12:45',n:'Mittagessen bei der Piazza Navona',d:'Lokal nach Lust und Laune, danach Pause in der Unterkunft.',ll:[41.8990,12.4731],k:'opt',q:'Piazza Navona, Roma',go:['walk',10]},
+   home('Pause','Ausruhen vor dem Pantheon.',['walk',7]),
+   {t:'14:50',n:'Piazza della Minerva',d:'Am Freitag verpasst: Berninis Elefant mit Obelisk, direkt hinter dem Pantheon.',ll:[41.8980,12.4777],q:'Piazza della Minerva, Roma',go:['walk',1]},
    {t:'15:00',n:'Pantheon',d:'Innenbesichtigung, 30–40 Minuten.',ll:[41.8986,12.4768],k:'fix',q:'Pantheon, Roma',go:['walk',15]},
    {t:'15:40',n:'Spanische Treppe',d:'Noch bei Tageslicht hinauf zur Kirche Trinità dei Monti.',ll:[41.9058,12.4823],q:'Piazza di Spagna, Roma',go:['walk',14]},
    via(41.9062,12.4836),
    {t:'16:20',n:'Pincio-Terrasse',d:'Sonnenuntergang (ca. 16:40) über der Piazza del Popolo.',ll:[41.9111,12.4776],q:'Terrazza del Pincio, Roma',go:['walk',3]},
    {t:'17:00',n:'Piazza del Popolo',d:'Von hier die Via del Corso entlang.',ll:[41.9107,12.4764],q:'Piazza del Popolo, Roma',go:['walk',12]},
    {n:'Via Condotti',d:'Weihnachtsbeleuchtung und Schaufenster.',ll:[41.9048,12.4796],q:'Via dei Condotti, Roma',go:['walk',20]},
-   home('18:15','Pause. Oder ab Via Condotti mit dem Taxi.',['walk',12]),
-   {t:'19:30',n:'Osteria delle Coppelle',d:'Piazza delle Coppelle',ll:[41.90095,12.47606],k:'fix',q:'Osteria delle Coppelle, Piazza delle Coppelle, Roma',go:['walk',12]},
-   home('Abend','')
+   home('18:15','Pause. 19:30 Abendessen, Restaurant frei wählen (ohne Reservierung lieber früh hingehen). Danach packen und Uber für Dienstag vorbuchen.')
   ]},
  {id:'di', wd:'Di', date:'8.12.', title:'Dienstag, 8. Dezember', sub:'Abreise am Vormittag',
-  note:'Kein Programm mehr: Frühstück, Check-out und Fahrt zum Flughafen. Taxi am Vorabend vorbestellen.',
+  note:'Kein Programm mehr: Frühstück, Check-out und mit dem vorgebuchten Uber zum Flughafen.',
   stops:[
-   home('Früh','Frühstück und Check-out. Etwa 3 Stunden vor Abflug losfahren.',['walk',2]),
-   {t:'Abreise',n:'Taxistand Largo Argentina',d:'Fixpreis pro Auto: 55 € nach Fiumicino, 40 € nach Ciampino. Fahrzeit 45–60 Minuten.',ll:[41.8955,12.4764],q:'Largo di Torre Argentina, Roma'}
+   home('Früh','Frühstück und Check-out. Das Uber holt euch etwa 3 Stunden vor Abflug an der Unterkunft ab, Fahrzeit 45–60 Minuten.')
   ]}
 ];
 
@@ -284,7 +278,8 @@ var ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 11.3 12.
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
 function key(ll){ return ll[0].toFixed(5)+','+ll[1].toFixed(5); }
 function gmaps(s){ return 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(s.q || (s.ll[0]+','+s.ll[1]))+'&travelmode=walking'; }
-function legText(mode,min){
+function legText(mode,min,label){
+  if(label) return label;
   if(mode==='taxi') return 'Taxi, ca. '+min+' Min.';
   if(mode==='direct') return 'im Gelände weiter';
   return min+' Min. zu Fuß';
@@ -322,7 +317,7 @@ DAYS.forEach(function(day){
     var cur=null;
     day.stops.forEach(function(s){
       if(cur){ cur.pts.push(s.ll); if(!s.via){ cur.b=s; day.legs.push(cur); cur=null; } }
-      if(!s.via && s.go){ cur={a:s,mode:s.go[0],min:s.go[1],pts:[s.ll]}; s.leg=cur; }
+      if(!s.via && s.go){ cur={a:s,mode:s.go[0],min:s.go[1],label:s.go[2],pts:[s.ll]}; s.leg=cur; }
     });
   }
 });
@@ -463,7 +458,7 @@ function renderList(){
     h+='</span></button>';
     h+='<a class="nav" href="'+gmaps(s)+'" target="_blank" rel="noopener" aria-label="Route zu '+esc(s.n)+' in Google Maps öffnen">'+ARROW+'</a>';
     h+='</article>';
-    if(!d.star && s.leg) h+='<div class="leg '+s.leg.mode+'"><span>'+legText(s.leg.mode,s.leg.min)+'<span data-leg="'+s.idx+'"></span></span></div>';
+    if(!d.star && s.leg) h+='<div class="leg '+s.leg.mode+'"><span>'+legText(s.leg.mode,s.leg.min,s.leg.label)+'<span data-leg="'+s.idx+'"></span></span></div>';
     else h+='<div class="gapv"></div>';
   });
   h+='<p class="foot">Station antippen: Karte springt dorthin. Pfeil rechts: Navigation ab dem aktuellen Standort in Google Maps. Gehzeiten sind Schätzwerte.</p>';
